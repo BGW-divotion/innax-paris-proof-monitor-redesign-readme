@@ -3,9 +3,13 @@
 ## About the Project
 
 **What is this?**
+
+This is only the readme file from a proprietary project. Since the ownership lays with INNAX, I can only show this public overview of the project.
+
 The **Paris Proof Monitor** is a dashboard application designed to help building managers and product owners track sustainability goals (KPIs) and manage building portfolios effectively. It serves as a control tower for visualizing energy data, maintenance plans (MJOP), and investment roadmaps to achieve "Paris Proof" status.
 
 **Who is it for?**
+
 This tool is built for Real Estate professionals, Sustainability Managers, and Product Owners who need a clear, high-level view of their portfolio's performance while retaining the ability to drill down into specific building details.
 
 **Key Features:**
